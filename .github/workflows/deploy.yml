@@ -43,6 +43,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: Version 1.0/docs/.vitepress/dist
+          retention-days: 1
 
   deploy:
     environment:
